@@ -37,30 +37,6 @@ Atualmente desenvolvendo sistemas completos com backend estruturado em camadas (
 
 </div>
 
----
-
-## 🧠 Projetos em Destaque
-
-### 🔹 Wnr Triagem
-Sistema completo com:
-- Autenticação JWT
-- Auditoria de ações
-- Relatórios financeiros
-- Estrutura modular organizada
-- Deploy com Docker + Gunicorn
-
-Foco em organização de domínio e boas práticas.
-
----
-
-## 🔥 Atividade
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NataRabelo&theme=tokyo-night&hide_border=true&area=true"/>
-</div>
-
----
-
 ## 🌐 Contato
 
 <div align="center">
